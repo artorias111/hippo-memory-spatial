@@ -1,0 +1,13 @@
+data/
+*.h5ad
+*.h5
+*.mtx
+*.rds
+.RData
+*.tar
+*.gz
+.pixi/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+papers/
