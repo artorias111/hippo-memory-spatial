@@ -20,6 +20,7 @@ hippo_memory_spatial = { path = ".", editable = true }
 all = "echo 'pipeline not built yet'"
 test = "pytest"
 lint = "ruff check ."
+download = "python scripts/00_download.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"
