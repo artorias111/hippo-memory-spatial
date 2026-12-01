@@ -1,7 +1,9 @@
 import hashlib
 import urllib.request
 
-from hippo_memory_spatial.config import RAW_DIR
+from hippo_memory_spatial.config import RAW_DIR, REPO_ROOT
+
+CHECKSUMS = REPO_ROOT / "metadata" / "checksums.tsv"
 
 GEO_DIR = RAW_DIR / "geo"
 SERIES_URL = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE223nnn/GSE223066/suppl"
@@ -57,14 +59,32 @@ def sha256(path):
             h.update(chunk)
     return h.hexdigest()
 
+def check_or_write_checksums(files):
+    hashes = {name: sha256(GEO_DIR / name) for _, name in files}
+    if not CHECKSUMS.exists():
+        with open(CHECKSUMS, "w") as f:
+            f.write("file\tsha256\n")
+            f.writelines(f"{name}\t{h}\n" for name, h in hashes.items())
+        print(f"wrote {CHECKSUMS}")
+        return
+    expected = {}
+    with open(CHECKSUMS) as f:
+        next(f)
+        for line in f:
+            name, h = line.rstrip("\n").split("\t")
+            expected[name] = h
+    bad = [name for name, h in hashes.items() if expected.get(name) != h]
+    if bad:
+        raise SystemExit(f"checksum mismatch or missing: {bad}")
+    print("all checksums match")
+
 
 def main():
     GEO_DIR.mkdir(parents=True, exist_ok=True)
     files = file_list()
     for url, name in files:
         download(url, GEO_DIR / name)
-    for _, name in files:
-        print(f"{sha256(GEO_DIR / name)}  {name}")
+    check_or_write_checksums(files)
 
 
 if __name__ == "__main__":
