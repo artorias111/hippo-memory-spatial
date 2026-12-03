@@ -1,0 +1,8 @@
+cell_type	min_nuclei_per_mouse	kept
+Astrocyte	8	False
+DG neuron	645	True
+Excitatory neuron	1477	True
+Inhibitory neuron	318	True
+Microglia	0	False
+OPC	13	False
+Oligodendrocyte	8	False

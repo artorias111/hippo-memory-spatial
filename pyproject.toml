@@ -22,6 +22,10 @@ test = "pytest"
 lint = "ruff check ."
 download = "python scripts/00_download.py"
 snrna-load = "python scripts/01_load_snrna.py"
+snrna-qc = "python scripts/02_snrna_qc.py"
+snrna-cluster = "python scripts/03_snrna_cluster.py"
+snrna-celltypes = "python scripts/04_snrna_celltypes.py"
+snrna-filter = "python scripts/05_snrna_filter.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"
