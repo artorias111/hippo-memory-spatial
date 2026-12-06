@@ -10,7 +10,7 @@ Unit: the mouse. Raw counts summed per mouse per cell type, n = 6 vs 6.
 
 pseudobulk plan:
 - Raw count taken, DESeq2 doesn't take normalized data.
-- One DESeq2 run per cell type. ~condition
+- One DESeq2 run per cell type. Main model: `~ condition` (SOR vs HC, and HC is the reference). Sensitivity: `~ log_median_depth + condition`.
 - Genes filtered by expression `filter_by_expr`
 - Positive control (IEGs): in `metadata/positive_controls.tsv`
 - FDR cutoff: BH FDR < 0.05 
