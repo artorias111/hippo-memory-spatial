@@ -29,6 +29,7 @@ snrna-filter = "python scripts/05_snrna_filter.py"
 snrna-de = "python scripts/06_snrna_de.py"
 snrna-de-depth = "python scripts/07_snrna_de_depth.py"
 gene-sets = "python scripts/08_gene_sets.py"
+snrna-gene-sets = "python scripts/09_snrna_gene_sets.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"

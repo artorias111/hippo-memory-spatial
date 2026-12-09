@@ -1,0 +1,10 @@
+gene_set	score	pvalue	cell_type	padj
+chromatin_remodeling	6.023	5.285e-09	DG neuron	4.756e-08
+dna_repair	3.16	0.002376	DG neuron	0.005345
+te_silencing	1.952	0.051	DG neuron	0.05738
+chromatin_remodeling	4.533	1.759e-05	Excitatory neuron	7.915e-05
+dna_repair	2.517	0.01776	Excitatory neuron	0.0261
+te_silencing	2.368	0.01791	Excitatory neuron	0.0261
+chromatin_remodeling	3.436	0.00178	Inhibitory neuron	0.005341
+dna_repair	1.466	0.1428	Inhibitory neuron	0.1428
+te_silencing	2.47	0.0203	Inhibitory neuron	0.0261

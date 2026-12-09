@@ -15,6 +15,8 @@ pseudobulk plan:
 - Positive control (IEGs): in `metadata/positive_controls.tsv`
 - FDR cutoff: BH FDR < 0.05 
 - Gene-set test: decoupler ulm on the Wald statistic, per cell type, BH across 3 sets x 3 cell types.
+- Gene-set p-values are also computed by sample-label permutation (all 6 vs 6 splits, DE rerun per split). 
+  - Reason: ulm treats genes as independent, and co-regulated genes make its p-values too small.
 - Null: Non-significant = no effect larger than the MDE (≈ 2.8 × lfcSE), reported per gene.
 
 Genome maintenance, three pre-specified GO Biological Process sets (mouse, including child terms):
