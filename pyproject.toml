@@ -33,6 +33,7 @@ snrna-gene-sets = "python scripts/09_snrna_gene_sets.py"
 snrna-gene-sets-perm = "python scripts/10_snrna_gene_sets_perm.py"
 bulk-de = "python scripts/11_bulk_de.py"
 bulk-gene-sets = "python scripts/12_bulk_gene_sets.py"
+figure = "python scripts/13_figure.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"
@@ -51,3 +52,6 @@ ruff = ">=0.17.6,<0.18"
 
 [tool.pixi.target.osx-arm64.dependencies]
 libarrow = { version = "==26.0.1", build = "*_1_cpu" }
+
+[tool.ruff]
+extend-exclude = ["notebooks"]
