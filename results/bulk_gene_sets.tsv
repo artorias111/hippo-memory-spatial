@@ -1,0 +1,4 @@
+gene_set	score	ulm_pvalue	ulm_padj	perm_pvalue	null_abs_score_95th
+chromatin_remodeling	6.067	3.979e-09	1.194e-08	0.05714	4.968
+dna_repair	-1.508	0.1974	0.2961	0.5714	3.932
+te_silencing	0.04439	0.9646	0.9646	1	2.47
