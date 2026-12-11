@@ -26,6 +26,13 @@ snrna-qc = "python scripts/02_snrna_qc.py"
 snrna-cluster = "python scripts/03_snrna_cluster.py"
 snrna-celltypes = "python scripts/04_snrna_celltypes.py"
 snrna-filter = "python scripts/05_snrna_filter.py"
+snrna-de = "python scripts/06_snrna_de.py"
+snrna-de-depth = "python scripts/07_snrna_de_depth.py"
+gene-sets = "python scripts/08_gene_sets.py"
+snrna-gene-sets = "python scripts/09_snrna_gene_sets.py"
+snrna-gene-sets-perm = "python scripts/10_snrna_gene_sets_perm.py"
+bulk-de = "python scripts/11_bulk_de.py"
+bulk-gene-sets = "python scripts/12_bulk_gene_sets.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"

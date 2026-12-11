@@ -1,0 +1,13 @@
+gene	expected_direction	paper_evidence
+Arc	up_in_SOR	visium
+Egr1	up_in_SOR	visium
+Egr3	up_in_SOR	visium
+Junb	up_in_SOR	visium
+Nr4a1	up_in_SOR	visium;qpcr
+Nr4a2	up_in_SOR	visium
+Nr4a3	up_in_SOR	visium
+Homer1	up_in_SOR	visium
+Per1	up_in_SOR	visium
+Dusp5	up_in_SOR	visium
+Sgk1	up_in_SOR	visium;qpcr
+Fos	up_in_SOR	bulk

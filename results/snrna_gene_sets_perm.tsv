@@ -1,0 +1,10 @@
+cell_type	gene_set	score	ulm_pvalue	perm_pvalue	null_abs_score_95th
+DG neuron	chromatin_remodeling	6.023	5.285e-09	0.1407	6.851
+DG neuron	dna_repair	3.16	0.002376	0.08874	3.366
+DG neuron	te_silencing	1.952	0.051	0.1342	2.444
+Excitatory neuron	chromatin_remodeling	4.533	1.759e-05	0.132	5.351
+Excitatory neuron	dna_repair	2.517	0.01776	0.1299	3.151
+Excitatory neuron	te_silencing	2.368	0.01791	0.06926	2.517
+Inhibitory neuron	chromatin_remodeling	3.436	0.00178	0.2857	5.234
+Inhibitory neuron	dna_repair	1.466	0.1428	0.1623	1.952
+Inhibitory neuron	te_silencing	2.47	0.0203	0.07359	2.619
