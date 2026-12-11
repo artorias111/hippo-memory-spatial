@@ -31,6 +31,7 @@ snrna-de-depth = "python scripts/07_snrna_de_depth.py"
 gene-sets = "python scripts/08_gene_sets.py"
 snrna-gene-sets = "python scripts/09_snrna_gene_sets.py"
 snrna-gene-sets-perm = "python scripts/10_snrna_gene_sets_perm.py"
+bulk-de = "python scripts/11_bulk_de.py"
 
 [tool.pixi.dependencies]
 python = "3.12.*"
