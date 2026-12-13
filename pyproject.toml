@@ -17,7 +17,7 @@ platforms = ["osx-arm64", "linux-64"]
 hippo_memory_spatial = { path = ".", editable = true }
 
 [tool.pixi.tasks]
-all = "echo 'pipeline not built yet'"
+all = { depends-on = ["snrna-load", "snrna-qc", "snrna-cluster", "snrna-celltypes", "snrna-filter", "snrna-de", "snrna-de-depth", "snrna-gene-sets", "snrna-gene-sets-perm", "bulk-de", "bulk-gene-sets", "figure"] }
 test = "pytest"
 lint = "ruff check ."
 download = "python scripts/00_download.py"
